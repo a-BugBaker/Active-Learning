@@ -1,9 +1,7 @@
-from model import AlexNet
+
 from dataset import ClientDataset
 import torch
 import numpy as np
-import random
-import math
 from torch.utils.data import Dataset, DataLoader
 import torch.nn.functional as F
 import copy
