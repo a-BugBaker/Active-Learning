@@ -2,6 +2,8 @@
 __pycache__/
 *.pyc
 
+.idea/
+
 # numpy数据
 *.npy
 
