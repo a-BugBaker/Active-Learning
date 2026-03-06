@@ -1,5 +1,19 @@
+# python缓存
 __pycache__/
-.idea/
+*.pyc
+
+# numpy数据
+*.npy
+
+# 实验数据
 client_data/
 total_data/
+
+# 训练结果
 result/
+
+# 日志
+*.txt
+
+# 图片（如果不想上传）
+*.png
